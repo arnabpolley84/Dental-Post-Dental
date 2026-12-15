@@ -1,0 +1,6 @@
+{
+  "name": "Dental Post Dental Clinic",
+  "description": "Complete, patient-centered dental care at Dental Post Dental Clinic in Haltu, Kolkata. Rated 4.8/5 on Google. Open 24 hours · LGBTQ+ friendly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
